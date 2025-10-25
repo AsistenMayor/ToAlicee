@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Alice 💖</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #ffeef8);
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+  }
+
+  .background-animation {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0; left: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.3) 2%, transparent 10%);
+    background-size: 10% 10%;
+    animation: move 15s linear infinite;
+    z-index: -1;
+  }
+
+  @keyframes move {
+    from { background-position: 0 0; }
+    to { background-position: 100% 100%; }
+  }
+
+  .container {
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: all 0.6s ease;
+  }
+
+  h1 { color: #ff5fa2; }
+  h2 { margin-top: 0; }
+  p { color: #555; }
+
+  button {
+    background: #ff5fa2;
+    border: none;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+  }
+
+  button:hover { background: #ff3d8c; transform: scale(1.05); }
+</style>
+</head>
+<body>
+
+<div class="background-animation"></div>
+<audio id="backsound" autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/10/11/audio_4d6a49b63f.mp3?filename=romantic-piano-loop-11885.mp3" type="audio/mp3">
+</audio>
+
+<div class="container" id="page">
+  <!-- Halaman 1 -->
+  <div id="page1">
+    <h1>AL</h1>
+    <h2>Untuk Alice</h2>
+    <p>Sebuah percobaan kecil untuk bikin kamu senyum lagi — versi bego lucu yang ngarep dimaafin.</p>
+    <h2>Hai Alice...</h2>
+    <p>Aku tahu akhir-akhir ini kamu pasti kesal sama aku, mungkin terlihat seperti laki-laki yang nggak bisa jaga sikap. Tapi jujur, aku cuma manusia yang sedang belajar untuk jadi lebih baik — untuk kamu.</p>
+    <button onclick="nextPage(2)">Lanjut ah 🥺</button>
+  </div>
+
+  <!-- Halaman 2 -->
+  <div id="page2" style="display:none;">
+    <h1>AL</h1>
+    <h2>Untuk Alice</h2>
+    <p>Sebuah percobaan kecil untuk bikin kamu senyum lagi — versi bego lucu yang ngarep dimaafin.</p>
+    <h2>Mungkin kamu kecewa...</h2>
+    <p>Dan aku ngerti banget kalau kepercayaan itu nggak bisa diminta begitu aja. Tapi aku ingin pelan-pelan nunjukin, kalau aku nggak seburuk itu. Aku mohon, berikan aku kesempatan terakhir untuk membuktikan kalau aku tidak seburuk itu :(</p>
+    <button onclick="nextPage(3)">Terus 💗</button>
+  </div>
+
+  <!-- Halaman 3 -->
+  <div id="page3" style="display:none;">
+    <h1>AL</h1>
+    <h2>Untuk Alice</h2>
+    <p>Sebuah percobaan kecil untuk bikin kamu senyum lagi — versi bego lucu yang ngarep dimaafin.</p>
+    <h2>Terima kasih, Alice 💖</h2>
+    <p>Kamu nggak tahu seberapa besar artinya buatku — dikasih kesempatan untuk dipercaya lagi. Lagu ini, halaman ini, semuanya cuma cara kecil buat bilang:</p>
+    <blockquote>“Aku masih di sini menunggu di kesempatan emas dari kamu.” 💫</blockquote>
+    <p>Setelah lihat ini kamu nggak usah chat aku ya,  
+    kamu chat saja saat kamu sudah buka pintu kesempatan itu untukku.</p>
+    <p>Aku pasti akan terus menunggu notifmu sampai kapanpun 💌</p>
+  </div>
+</div>
+
+<script>
+function nextPage(pageNum) {
+  document.querySelectorAll('.container > div').forEach(div => div.style.display = 'none');
+  document.getElementById('page' + pageNum).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
